@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.gymmigo.app.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_workout"
+        android:name="com.gymmigo.app.ui.workout.WorkoutFragment"
+        android:label="@string/nav_workout">
+        
+        <action
+            android:id="@+id/action_workout_to_history"
+            app:destination="@id/nav_workout_history" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_workout_history"
+        android:name="com.gymmigo.app.ui.workout.WorkoutHistoryFragment"
+        android:label="@string/workout_history" />
+
+    <fragment
+        android:id="@+id/nav_plans"
+        android:name="com.gymmigo.app.ui.plans.PlansFragment"
+        android:label="@string/nav_plans">
+        
+        <action
+            android:id="@+id/action_plans_to_create"
+            app:destination="@id/nav_create_plan" />
+        
+        <action
+            android:id="@+id/action_plans_to_generate"
+            app:destination="@id/nav_generate_plan" />
+        
+        <action
+            android:id="@+id/action_plans_to_detail"
+            app:destination="@id/nav_plan_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_create_plan"
+        android:name="com.gymmigo.app.ui.plans.CreatePlanFragment"
+        android:label="@string/create_plan" />
+
+    <fragment
+        android:id="@+id/nav_generate_plan"
+        android:name="com.gymmigo.app.ui.plans.GeneratePlanFragment"
+        android:label="@string/generate_plan" />
+
+    <fragment
+        android:id="@+id/nav_plan_detail"
+        android:name="com.gymmigo.app.ui.plans.PlanDetailFragment"
+        android:label="Plan Details">
+        
+        <argument
+            android:name="planId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_analytics"
+        android:name="com.gymmigo.app.ui.analytics.AnalyticsFragment"
+        android:label="@string/nav_analytics" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.gymmigo.app.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+
+</navigation>

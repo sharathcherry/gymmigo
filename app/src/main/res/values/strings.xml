@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GYMMIGO</string>
+    
+    <!-- Onboarding -->
+    <string name="welcome_title">Welcome to GYMMIGO</string>
+    <string name="welcome_subtitle">Your personal fitness companion</string>
+    <string name="get_started">Get Started</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="finish">Finish</string>
+    <string name="skip">Skip</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">Tell us about yourself</string>
+    <string name="age">Age</string>
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="prefer_not_to_say">Prefer not to say</string>
+    <string name="cm">cm</string>
+    <string name="kg">kg</string>
+    <string name="years">years</string>
+    
+    <!-- Goals -->
+    <string name="goals_title">What\'s your fitness goal?</string>
+    <string name="muscle_gain">Build Muscle</string>
+    <string name="fat_loss">Lose Fat</string>
+    <string name="strength">Build Strength</string>
+    <string name="endurance">Improve Endurance</string>
+    <string name="general_fitness">General Fitness</string>
+    
+    <!-- Experience -->
+    <string name="experience_title">Experience Level</string>
+    <string name="beginner">Beginner</string>
+    <string name="beginner_desc">New to fitness or less than 6 months</string>
+    <string name="intermediate">Intermediate</string>
+    <string name="intermediate_desc">6 months to 2 years of training</string>
+    <string name="advanced">Advanced</string>
+    <string name="advanced_desc">More than 2 years of consistent training</string>
+    
+    <!-- Schedule -->
+    <string name="schedule_title">How many days per week?</string>
+    <string name="days_per_week">%d days per week</string>
+    
+    <!-- Equipment -->
+    <string name="equipment_title">Available Equipment</string>
+    <string name="gym_full">Full Gym Access</string>
+    <string name="home_gym">Home Gym</string>
+    <string name="minimal">Minimal Equipment</string>
+    <string name="bodyweight_only">Bodyweight Only</string>
+    <string name="dumbbells">Dumbbells</string>
+    <string name="barbells">Barbells</string>
+    <string name="machines">Machines</string>
+    <string name="cables">Cables</string>
+    <string name="resistance_bands">Resistance Bands</string>
+    <string name="pull_up_bar">Pull-up Bar</string>
+    
+    <!-- Injuries -->
+    <string name="injuries_title">Any Injuries or Limitations?</string>
+    <string name="injuries_hint">Enter any injuries or limitations (optional)</string>
+    <string name="no_injuries">No injuries or limitations</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_plans">Plans</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_welcome">Welcome back!</string>
+    <string name="start_workout">Start Workout</string>
+    <string name="quick_start">Quick Start</string>
+    <string name="recent_workouts">Recent Workouts</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="days_streak">%d days</string>
+    <string name="workouts_this_week">Workouts this week</string>
+    <string name="total_volume">Total Volume</string>
+    <string name="no_recent_workouts">No recent workouts</string>
+    
+    <!-- Workout -->
+    <string name="active_workout">Active Workout</string>
+    <string name="add_exercise">Add Exercise</string>
+    <string name="add_set">Add Set</string>
+    <string name="finish_workout">Finish Workout</string>
+    <string name="cancel_workout">Cancel Workout</string>
+    <string name="rest_timer">Rest Timer</string>
+    <string name="set_number">Set %d</string>
+    <string name="reps">Reps</string>
+    <string name="weight_label">Weight</string>
+    <string name="rest_time">Rest</string>
+    <string name="seconds">sec</string>
+    <string name="workout_duration">Duration</string>
+    <string name="workout_complete">Workout Complete!</string>
+    <string name="great_job">Great job!</string>
+    <string name="workout_summary">Workout Summary</string>
+    <string name="exercises_completed">Exercises: %d</string>
+    <string name="sets_completed">Sets: %d</string>
+    <string name="volume_lifted">Volume: %.1f kg</string>
+    
+    <!-- Workout History -->
+    <string name="workout_history">Workout History</string>
+    <string name="no_workouts_yet">No workouts yet</string>
+    <string name="start_first_workout">Start your first workout!</string>
+    
+    <!-- Plans -->
+    <string name="my_plans">My Plans</string>
+    <string name="create_plan">Create Plan</string>
+    <string name="generate_plan">Generate with AI</string>
+    <string name="plan_name">Plan Name</string>
+    <string name="plan_description">Description</string>
+    <string name="weekly_schedule">Weekly Schedule</string>
+    <string name="add_day">Add Day</string>
+    <string name="save_plan">Save Plan</string>
+    <string name="delete_plan">Delete Plan</string>
+    <string name="clone_plan">Clone Plan</string>
+    <string name="edit_plan">Edit Plan</string>
+    <string name="no_plans">No workout plans</string>
+    <string name="create_first_plan">Create your first plan or generate one with AI!</string>
+    <string name="ai_generated">AI Generated</string>
+    <string name="custom">Custom</string>
+    
+    <!-- AI Generation -->
+    <string name="generating_plan">Generating your personalized plan…</string>
+    <string name="generation_error">Failed to generate plan. Please check your API key.</string>
+    <string name="api_key_required">API key required</string>
+    <string name="enter_api_key">Please enter your API key in Settings</string>
+    
+    <!-- Analytics -->
+    <string name="progress">Progress</string>
+    <string name="this_week">This Week</string>
+    <string name="this_month">This Month</string>
+    <string name="all_time">All Time</string>
+    <string name="volume_chart">Volume Lifted</string>
+    <string name="consistency_chart">Workout Consistency</string>
+    <string name="exercise_progress">Exercise Progress</string>
+    <string name="select_exercise">Select Exercise</string>
+    <string name="personal_records">Personal Records</string>
+    <string name="pr">PR</string>
+    
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme">Theme</string>
+    <string name="light_mode">Light</string>
+    <string name="dark_mode">Dark</string>
+    <string name="system_default">System Default</string>
+    <string name="accent_color">Accent Color</string>
+    <string name="api_settings">API Settings</string>
+    <string name="api_key">API Key</string>
+    <string name="api_key_hint">Enter your OpenAI API key</string>
+    <string name="api_key_saved">API key saved</string>
+    <string name="profile_settings">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="units">Units</string>
+    <string name="metric">Metric (kg, cm)</string>
+    <string name="imperial">Imperial (lbs, in)</string>
+    <string name="about">About</string>
+    <string name="version">Version %s</string>
+    <string name="data">Data</string>
+    <string name="export_data">Export Data</string>
+    <string name="clear_data">Clear All Data</string>
+    <string name="clear_data_warning">This will delete all your workout data. This action cannot be undone.</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirm</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="search">Search</string>
+    <string name="no_results">No results found</string>
+    
+    <!-- Days of Week -->
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    <string name="rest_day">Rest Day</string>
+    
+    <!-- Muscle Groups -->
+    <string name="chest">Chest</string>
+    <string name="back">Back</string>
+    <string name="shoulders">Shoulders</string>
+    <string name="biceps">Biceps</string>
+    <string name="triceps">Triceps</string>
+    <string name="legs">Legs</string>
+    <string name="quadriceps">Quadriceps</string>
+    <string name="hamstrings">Hamstrings</string>
+    <string name="glutes">Glutes</string>
+    <string name="calves">Calves</string>
+    <string name="core">Core</string>
+    <string name="abs">Abs</string>
+    <string name="full_body">Full Body</string>
+    <string name="upper_body">Upper Body</string>
+    <string name="lower_body">Lower Body</string>
+    <string name="push">Push</string>
+    <string name="pull">Pull</string>
+    
+    <!-- Additional Missing Strings -->
+    <!-- Analytics -->
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="workouts">Workouts</string>
+    <string name="volume_over_time">Volume Over Time</string>
+    <string name="workout_frequency">Workout Frequency</string>
+    <string name="muscle_distribution">Muscle Group Distribution</string>
+    <string name="no_analytics_data">Complete some workouts to see your analytics</string>
+    
+    <!-- Plans -->
+    <string name="active_plan">Active Plan</string>
+    <string name="no_plans_hint">Create your first plan or generate one with AI</string>
+    
+    <!-- Settings -->
+    <string name="ai_settings">AI Settings</string>
+    <string name="not_configured">Not configured</string>
+    <string name="configured">Configured</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Workout -->
+    <string name="workout">Workout</string>
+    <string name="duration">Duration</string>
+    <string name="volume">Volume</string>
+    <string name="sets">Sets</string>
+    <string name="exercises">Exercises</string>
+    <string name="add_exercises_start">Add exercises to start your workout</string>
+    <string name="workout_name">Workout Name</string>
+    <string name="cancel_workout_message">Are you sure you want to cancel this workout? All progress will be lost.</string>
+    <string name="finish_workout_message">Are you sure you want to finish this workout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>

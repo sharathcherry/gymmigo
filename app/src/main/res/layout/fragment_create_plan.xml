@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_md"
+    android:background="?android:colorBackground">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create New Plan"
+        android:textAppearance="@style/TextAppearance.Gymmigo.Headline2"
+        android:textColor="?colorOnBackground"
+        android:layout_marginBottom="@dimen/spacing_lg" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Gymmigo.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/plan_name">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_plan_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

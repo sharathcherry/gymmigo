@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme -->
+    <style name="Theme.Gymmigo" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        
+        <!-- Tertiary Colors -->
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+        
+        <!-- Background Colors -->
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorOnBackground">@color/on_background_light</item>
+        
+        <!-- Surface Colors -->
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/on_surface_light</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_light</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_light</item>
+        
+        <!-- Error Colors -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+        
+        <!-- Outline -->
+        <item name="colorOutline">@color/outline_light</item>
+        
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/surface_light</item>
+        
+        <!-- Widget Styles -->
+        <item name="materialButtonStyle">@style/Widget.Gymmigo.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.Gymmigo.CardView</item>
+        <item name="textInputStyle">@style/Widget.Gymmigo.TextInputLayout</item>
+    </style>
+    
+    <!-- Button Style -->
+    <style name="Widget.Gymmigo.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">@dimen/corner_radius_md</item>
+        <item name="android:minHeight">@dimen/button_height_md</item>
+    </style>
+    
+    <style name="Widget.Gymmigo.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">@dimen/corner_radius_md</item>
+        <item name="android:minHeight">@dimen/button_height_md</item>
+    </style>
+    
+    <style name="Widget.Gymmigo.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/button_height_md</item>
+    </style>
+    
+    <!-- Card Style -->
+    <style name="Widget.Gymmigo.CardView" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">@dimen/corner_radius_lg</item>
+        <item name="cardElevation">@dimen/elevation_sm</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+    </style>
+    
+    <style name="Widget.Gymmigo.CardView.Elevated" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/corner_radius_lg</item>
+        <item name="cardElevation">@dimen/elevation_md</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+    </style>
+    
+    <!-- Text Input Style -->
+    <style name="Widget.Gymmigo.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/corner_radius_md</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/corner_radius_md</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/corner_radius_md</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/corner_radius_md</item>
+    </style>
+    
+    <!-- Text Styles -->
+    <style name="TextAppearance.Gymmigo.Headline1" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontWeight">700</item>
+    </style>
+    
+    <style name="TextAppearance.Gymmigo.Headline2" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontWeight">600</item>
+    </style>
+    
+    <style name="TextAppearance.Gymmigo.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontWeight">600</item>
+    </style>
+    
+    <style name="TextAppearance.Gymmigo.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontWeight">500</item>
+    </style>
+    
+    <style name="TextAppearance.Gymmigo.Body" parent="TextAppearance.Material3.BodyLarge" />
+    
+    <style name="TextAppearance.Gymmigo.BodySmall" parent="TextAppearance.Material3.BodyMedium" />
+    
+    <style name="TextAppearance.Gymmigo.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/on_surface_variant_light</item>
+    </style>
+    
+    <!-- Chip Style -->
+    <style name="Widget.Gymmigo.Chip.Choice" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">@dimen/corner_radius_full</item>
+        <item name="checkedIconEnabled">false</item>
+    </style>
+    
+    <!-- Bottom Navigation Style -->
+    <style name="Widget.Gymmigo.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/surface_light</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+</resources>

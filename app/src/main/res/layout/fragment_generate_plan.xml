@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_md"
+    android:background="?android:colorBackground"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_ai"
+        app:tint="?colorPrimary"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="AI Workout Plan Generator"
+        android:textAppearance="@style/TextAppearance.Gymmigo.Headline2"
+        android:textColor="?colorOnBackground"
+        android:textAlignment="center" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:text="Generate a personalized workout plan based on your profile, goals, and available equipment"
+        android:textAppearance="@style/TextAppearance.Gymmigo.Body"
+        android:textColor="?colorOnSurfaceVariant"
+        android:textAlignment="center" />
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/txt_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:textAppearance="@style/TextAppearance.Gymmigo.Body"
+        android:textColor="?colorPrimary"
+        android:visibility="gone" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_generate"
+        style="@style/Widget.Gymmigo.Button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:text="@string/generate_plan"
+        app:icon="@drawable/ic_ai" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="Your plan will be created using NVIDIA AI based on your fitness profile"
+        android:textAppearance="@style/TextAppearance.Gymmigo.BodySmall"
+        android:textColor="?colorOnSurfaceVariant"
+        android:textAlignment="center" />
+
+</LinearLayout>
